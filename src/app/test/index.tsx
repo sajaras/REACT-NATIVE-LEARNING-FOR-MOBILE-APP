@@ -13,7 +13,7 @@ export default function DataComponent() {
 
   return (
     <View style={styles.center}>
-      <Text style={styles.title}>🎉 Test Page Loaded!</Text>
+      <Text style={styles.title}>🎉 Test Page Loaded Man!</Text>
       <Text style={styles.body}>
         {data ? `Data: ${data}` : 'Loading...'}
       </Text>
